@@ -1,32 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ketanchaudhary.ninja/</loc>
-    <lastmod>2025-06-19</lastmod>
+    <loc>https://portfolio-ketan.vercel.app/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ketanchaudhary.ninja/#about</loc>
-    <lastmod>2025-06-19</lastmod>
+    <loc>https://portfolio-ketan.vercel.app/#about</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ketanchaudhary.ninja/#tech</loc>
-    <lastmod>2025-06-19</lastmod>
+    <loc>https://portfolio-ketan.vercel.app/#tech</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ketanchaudhary.ninja/#projects</loc>
-    <lastmod>2025-06-19</lastmod>
+    <loc>https://portfolio-ketan.vercel.app/#experience</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ketanchaudhary.ninja/#contact</loc>
-    <lastmod>2025-06-19</lastmod>
+    <loc>https://portfolio-ketan.vercel.app/#projects</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portfolio-ketan.vercel.app/#contact</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

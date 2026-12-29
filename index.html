@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Ketan-Chaudhary</title>
     <link rel="icon" href="assets/imgs/logo-k.png" type="image/icon type">
-    <link rel="canonical" href="https://www.ketanchaudhary.ninja/" />
+    <link rel="canonical" href="https://portfolio-ketan.vercel.app/" />
     <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
     <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
     <link rel="stylesheet" href="assets/css/style_min.css">
@@ -20,28 +20,28 @@
 
 
     <!-- Primary Meta Tags -->
-    <meta name="title" content="Ketan Chaudhary | DevOps Enthusiast">
+    <meta name="title" content="Ketan Chaudhary | DevOps Engineer">
     <meta name="description"
-        content="Ketan Chaudhary is a DevOps engineer skilled in JavaScript, React, AWS, Docker, Terraform, and cloud-native technologies. View portfolio, projects, and contact info.">
+        content="Ketan Chaudhary is a DevOps engineer specializing in AWS cloud infrastructure, Terraform, Terragrunt, Docker, CI/CD automation, and Go/Python tooling. View portfolio, projects, and contact info.">
 
     <meta name="keywords"
-        content="Ketan Chaudhary, software developer, full-stack developer, DevOps engineer, React developer, JavaScript, AWS, Docker, Terraform, Node.js, portfolio, cloud engineer, frontend developer, backend developer, DevOps projects">
+        content="Ketan Chaudhary, DevOps engineer, AWS, Terraform, Terragrunt, Docker, ConTUI, GitHub Actions, Jenkins, Go, Python, cloud engineer, CI/CD, portfolio, DevOps projects">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ketanchaudhary.ninja/">
-    <meta property="og:title" content="Ketan Chaudhary | Full-Stack Developer & DevOps Enthusiast">
+    <meta property="og:url" content="https://portfolio-ketan.vercel.app/">
+    <meta property="og:title" content="Ketan Chaudhary | DevOps Engineer">
     <meta property="og:description"
-        content="Portfolio of Ketan Chaudhary – Full-Stack Developer with DevOps experience. Explore my projects and skills in JavaScript, React, AWS, Docker, and more.">
-    <meta property="og:image" content="https://ketanchaudhary.ninja/assets/imgs/project.jpg">
+        content="Portfolio of Ketan Chaudhary – DevOps Engineer building automated AWS infrastructure, reliable CI/CD pipelines, and practical developer tooling.">
+    <meta property="og:image" content="https://portfolio-ketan.vercel.app/assets/imgs/project.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://ketanchaudhary.ninja/">
-    <meta property="twitter:title" content="Ketan Chaudhary | Full-Stack Developer & DevOps Enthusiast">
+    <meta property="twitter:url" content="https://portfolio-ketan.vercel.app/">
+    <meta property="twitter:title" content="Ketan Chaudhary | DevOps Engineer">
     <meta property="twitter:description"
-        content="Portfolio of Ketan Chaudhary – Full-Stack Developer with DevOps experience. Explore my projects and skills in JavaScript, React, AWS, Docker, and more.">
-    <meta property="twitter:image" content="https://ketanchaudhary.ninja/assets/imgs/project.jpg">
+        content="Portfolio of Ketan Chaudhary – DevOps Engineer building automated AWS infrastructure, reliable CI/CD pipelines, and practical developer tooling.">
+    <meta property="twitter:image" content="https://portfolio-ketan.vercel.app/assets/imgs/project.jpg">
 
     <!-- Project Card Styles -->
     <style>
@@ -97,16 +97,160 @@
         }
 
         .featured-badge {
+            position: static !important;
+            top: auto !important;
+            right: auto !important;
+            left: auto !important;
+            flex-shrink: 0;
             background: linear-gradient(135deg, #7c3aed, #5b21b6);
             color: white;
-            padding: 0.35rem 0.8rem;
+            padding: 0.3rem 0.72rem;
             border-radius: 20px;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.5px;
             white-space: nowrap;
             box-shadow: 0 2px 4px rgba(124, 58, 237, 0.3);
+        }
+
+        .featured-badge.badge-pinned {
+            background: linear-gradient(135deg, #059669, #047857);
+            box-shadow: 0 2px 4px rgba(5, 150, 105, 0.3);
+        }
+
+        .project-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            font-size: 0.8rem;
+            color: #6b7280;
+            margin-bottom: 1rem;
+        }
+
+        .project-meta a {
+            color: #7c3aed;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .project-meta a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact Info Cards */
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+            margin-bottom: 2.25rem;
+            text-align: left;
+        }
+
+        @media screen and (max-width: 640px) {
+            .contact-info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .contact-info-card {
+            background: #f8fafc;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 1.1rem 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+            transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .contact-info-card:hover {
+            border-color: rgba(124, 58, 237, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px -6px rgba(124, 58, 237, 0.14);
+        }
+
+        .contact-info-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(124, 58, 237, 0.1);
+            color: #7c3aed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-info-label {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #6b7280;
+            margin-bottom: 0.15rem;
+        }
+
+        .contact-info-value {
+            color: #1f2937;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: block;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .contact-info-value:hover {
+            color: #7c3aed;
+            text-decoration: none;
+        }
+
+        .copy-email-btn {
+            margin-left: auto;
+            border: 1px solid #d1d5db;
+            background: #ffffff;
+            color: #4b5563;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.3rem 0.6rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .copy-email-btn:hover {
+            border-color: #7c3aed;
+            color: #7c3aed;
+        }
+
+        #result {
+            margin-top: 1rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: none;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+        }
+
+        #result.is-success {
+            display: block;
+            background: #ecfdf5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+        }
+
+        #result.is-error {
+            display: block;
+            background: #fef2f2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
         }
 
         .project-description {
@@ -407,7 +551,7 @@
                 <span class="up">HI!</span>
                 <span class="down" style="width: max-content;">I am Ketan Chaudhary</span>
             </h1>
-            <p class="header-subtitle">DevOps & Platform Engineer</p>
+            <p class="header-subtitle">DevOps Engineer</p>
             <button class="btn btn-primary" onclick="scrollToSection('projects')">Visit My Works</button>
 
         </div>
@@ -432,11 +576,11 @@
                                 class="ti-linkedin"></i></a>
                     </div>
                     <p>
-                        Hi, I’m Ketan — a dedicated DevOps and Platform Engineer with a strong focus on building and managing scalable cloud infrastructure, primarily on AWS. I specialize in Infrastructure as Code using Terraform, CI/CD automation, containerized applications, and serverless architectures.
+                        Hi, I’m Ketan — a DevOps Engineer focused on building automated AWS cloud infrastructure, reliable delivery pipelines, and practical tooling for production teams. I work hands-on with Infrastructure as Code using Terraform and Terragrunt, CI/CD automation, containerized deployments, and serverless architectures.
                         <br><br>
-                        With professional experience spanning companies like Cerebrone.ai, Underpin Services, and Qtiminds, I have successfully designed secure private networking architectures, orchestrated containerized workloads on AWS ECS, and implemented zero-downtime deployment strategies. My technical expertise covers tools like Docker, Jenkins, GitHub Actions, and monitoring systems like Prometheus and Grafana.
+                        Across roles at <strong>Cerebrone.ai</strong>, <strong>Underpin Services</strong>, and <strong>Qtiminds</strong>, I’ve designed private networking with VPC Endpoints and AWS PrivateLink, orchestrated containerized workloads on ECS Fargate with Blue-Green zero-downtime deployments, configured hybrid Jenkins runners, and managed event-driven workflows using Lambda, SQS, KMS, OpenSearch, QuickSight, and CloudWatch.
                         <br><br>
-                        I am deeply passionate about bridging the gap between development and operations, reducing system downtime, and improving operational efficiency to deliver highly reliable, production-ready cloud environments.
+                        Outside day-to-day infrastructure work, I build developer utilities in Python and Go — including <a href="https://github.com/Ketan-Chaudhary/ConTUI" target="_blank" rel="noopener noreferrer"><strong>ConTUI</strong></a>, a keyboard-driven Docker management dashboard for the terminal, and a concurrent Go log-shipping agent.
                     </p>
                     <button class="btn-rounded btn btn-outline-primary mt-4"> <a
                             href="Ketan-Chaudhary-Resume.pdf"
@@ -643,30 +787,76 @@
     <section class="section" id="contact">
         <div class="container text-center">
             <p class="section-subtitle">How can you communicate?</p>
-            <h6 class="section-title mb-5">Contact Me</h6>
+            <h2 class="section-title mb-4">Contact Me</h2>
+            <p class="section-description col-md-8 m-auto mb-5" style="color: #4b5563;">
+                Open to DevOps opportunities, AWS &amp; Terraform architecture, CI/CD automation, and open-source collaboration. Reach out directly or send a message below.
+            </p>
+
+            <div class="col-md-10 col-lg-9 m-auto">
+                <div class="contact-info-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                        <div style="min-width: 0;">
+                            <span class="contact-info-label">Email</span>
+                            <a href="mailto:ketan-devops@zohomail.in" class="contact-info-value">ketan-devops@zohomail.in</a>
+                        </div>
+                        <button type="button" class="copy-email-btn" data-copy="ketan-devops@zohomail.in">Copy</button>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div>
+                            <span class="contact-info-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/ketan-chaudhary-poonia/" target="_blank" rel="noopener noreferrer" class="contact-info-value">ketan-chaudhary-poonia</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fab fa-github"></i></div>
+                        <div>
+                            <span class="contact-info-label">GitHub</span>
+                            <a href="https://github.com/Ketan-Chaudhary" target="_blank" rel="noopener noreferrer" class="contact-info-value">@Ketan-Chaudhary</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <span class="contact-info-label">Location</span>
+                            <span class="contact-info-value">India · Remote (UTC+05:30)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- contact form -->
-            <form method="POST" id="form" class="contact-form col-md-10 col-lg-8 m-auto">
+            <form method="POST" id="form" class="contact-form col-md-10 col-lg-9 m-auto">
                 <input type="hidden" name="access_key" value="6fa0feaf-c749-4887-b4f4-a0a3ef7d0f12">
                 <div class="form-row">
                     <div class="form-group col-sm-6">
-                        <input type="text" size="50" name="Name" class="form-control" placeholder="Your Name" required>
+                        <input type="text" size="50" name="Name" class="form-control" placeholder="Your Name"
+                            aria-label="Your Name" autocomplete="name" required>
                     </div>
                     <div class="form-group col-sm-6">
-                        <input type="email" name="email" class="form-control" placeholder="Enter Email" requried>
+                        <input type="email" name="email" class="form-control" placeholder="Enter Email"
+                            aria-label="Your Email" autocomplete="email" required>
                     </div>
                     <div class="form-group col-sm-12">
-                        <input type="text" class="form-control" name="subject" placeholder="Email Subject" required>
+                        <input type="text" class="form-control" name="subject" placeholder="Email Subject"
+                            aria-label="Email Subject" required>
                     </div>
                     <div class="form-group col-sm-12">
                         <textarea name="comment" id="comment" rows="6" class="form-control"
-                            placeholder="Message...."></textarea>
+                            placeholder="Tell me about the role, project, or collaboration..."
+                            aria-label="Message" required></textarea>
                     </div>
-                    <div class="h-captcha" data-captcha="true"></div>
+                    <div class="form-group col-sm-12 text-left">
+                        <div class="h-captcha" data-captcha="true"></div>
+                    </div>
 
-                    <div class="form-group col-sm-12 mt-3">
-                        <button type="submit" value="Send Message" class="btn btn-outline-primary rounded">Submit
-                            Form</button>
-                        <div id="result"></div>
+                    <div class="form-group col-sm-12 mt-2">
+                        <button type="submit" id="submit-btn" class="btn btn-primary rounded px-4 py-2">Send Message</button>
+                        <div id="result" role="status" aria-live="polite"></div>
                     </div>
                 </div>
             </form><!-- end of contact form -->
